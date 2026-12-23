@@ -3,13 +3,13 @@
   "version": "0.1.0",
   "description": "Template repository for building standalone Qiuyue OS App SDK v3 packages.",
   "license": "MIT",
-  "homepage": "https://github.com/dixiatielu/qiuyue-app-template#readme",
+  "homepage": "https://github.com/Qiuyue-OS/qiuyue-app-template#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dixiatielu/qiuyue-app-template.git"
+    "url": "git+https://github.com/Qiuyue-OS/qiuyue-app-template.git"
   },
   "bugs": {
-    "url": "https://github.com/dixiatielu/qiuyue-app-template/issues"
+    "url": "https://github.com/Qiuyue-OS/qiuyue-app-template/issues"
   },
   "type": "module",
   "engines": {
