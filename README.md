@@ -2,12 +2,12 @@
 
 English | [简体中文](README.zh.md)
 
-Starter template for building standalone **Qiuyue OS** Apps on **App SDK v3** (`qiuyue-app-sdk`).
+Starter template for building standalone **Qiuyue OS** Apps on **App SDK v3** (`@qiuyue-os/app-sdk`).
 
 ## Features
 
 - Root `app.json` + `index.ts` + `package.json` layout compatible with direct source installation (`qiuyue apps install git+https://...`)
-- `qiuyue-app-sdk` declared in `dependencies` (zero transitive dependencies)
+- `@qiuyue-os/app-sdk` declared in `dependencies` (zero transitive dependencies)
 - Example read-only & write tools, isolated `ctx.storage`, least-privilege `permissions`, and a declarative read-only WebUI `view`
 - Built-in `node:test` unit tests, `esbuild` production bundle (`dist/`), and GitHub Actions CI
 
