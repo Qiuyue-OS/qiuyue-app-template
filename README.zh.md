@@ -2,12 +2,12 @@
 
 [English](README.md) | 简体中文
 
-基于 **App SDK v3**（`qiuyue-app-sdk`）构建独立第三方 **Qiuyue OS** 应用的最小启动模板。
+基于 **App SDK v3**（`@qiuyue-os/app-sdk`）构建独立第三方 **Qiuyue OS** 应用的最小启动模板。
 
 ## 特性
 
 - 根目录直出 `app.json` + `index.ts` + `package.json`，天然支持 `apps install git+https://...` 一键源码安装
-- `qiuyue-app-sdk` 置于 `dependencies`（零传递依赖）
+- `@qiuyue-os/app-sdk` 置于 `dependencies`（零传递依赖）
 - 内置只读与写入工具、隔离存储 `ctx.storage`、最小权限声明 `permissions` 以及只读声明式 WebUI 视图 `views`
 - 自带 Node 原生 `node:test` 单测、`esbuild` 产物打包脚本（`dist/`）及 GitHub Actions CI
 

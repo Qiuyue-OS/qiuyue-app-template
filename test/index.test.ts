@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import app from '../index.ts';
-import type { AppContext, AppDeclarativeViewData, AppTool } from 'qiuyue-app-sdk';
+import type { AppContext, AppDeclarativeViewData, AppTool } from '@qiuyue-os/app-sdk';
 
 function createMockContext(settings: Record<string, unknown> = {}) {
   const store = new Map<string, unknown>();

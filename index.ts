@@ -3,7 +3,7 @@ import {
   defineApp,
   type AppContext,
   type AppDeclarativeViewData,
-} from 'qiuyue-app-sdk';
+} from '@qiuyue-os/app-sdk';
 
 export interface NoteEntry {
   id: string;
